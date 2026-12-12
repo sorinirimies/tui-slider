@@ -65,4 +65,4 @@ The `vhs-all` command automatically discovers all `.tape` files in `examples/vhs
 
 ## License
 
-All examples are released under the same MIT license as the main library.
+All examples are released under the same MIT OR Apache-2.0 license as the main library.
